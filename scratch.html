@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some places that Stephen has visted</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+    <!-- Navigation Header -->
+    <header>
+        <h1>Some places that Stephen has visited</h1>
+        <nav>
+            <a href="index.html">Home & Résumé</a> | 
+            <a href="scratch.html">Travel Locations</a> | 
+            <a href="app.html">Budget Tracker App</a> |
+            <a href="#tableau-section">Jump to Tableau Analytics</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+
+        <!-- DIV 1: Nested Destinations List -->
+        <div class="card-box">
+            <h2>Here's just a few:</h2>
+            <p>Here are some of the locations I have traveled to in recent years, split between Domestic and International:</p>
+            
+            <!-- Nested List Requirement: Ordered list inside Unordered list -->
+            <ul>
+                <li><strong>United States Destinations</strong>
+                    <ol>
+                        <li>The California Redwoods
+        <br>
+        <img src="images/redwoods.jpg" alt="California Redwoods" class="destination-img">
+    </li>
+    <li>Mount Whitney, California
+        <br>
+        <img src="images/mount-whitney.jpeg" alt="Mount Whitney" class="destination-img">
+    </li>
+    <li>Washington, D.C.
+        <br>
+        <img src="images/washington-dc.jpeg" alt="Washington DC" class="destination-img">
+    </li>
+    <li>Kolob Canyons, Zion National Park, Utah
+        <br>
+        <img src="images/kolob-canyons.jpeg" alt="Kolob Canyons" class="destination-img">
+    </li>
+                    </ol>
+                </li>
+                <li><strong>International Destinations</strong>
+                    <ol>
+                        <li>Dominica (Caribbean)
+                        <br>
+        <img src="images/Dominica.jpeg" alt="Dominica" class="destination-img">
+    </li>
+                        <li>Kenora, Ontario (Canada)</li>
+                        <img src="images/kenora.jpeg" alt="Kenora" class="destination-img">
+    </li>
+                    </ol>
+                </li>
+            </ul>
+        </div>
+
+        <!-- DIV 2: Featured Photo & Video Section -->
+        <div class="card-box">
+            <h2>How to Hike Mount Whitney</h2>
+            <p>If you're wondering what it's like to hike Mount Whitney, check out this video!</p>
+            
+            <!-- Responsive Embedded YouTube Video -->
+            <div class="responsive-video">
+                <iframe 
+                    src="https://www.youtube.com/embed/U0Cd8jbj5zg" 
+                    title="Hiking Mount Whitney Video" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+<!-- DIV 3: Interactive Tableau Dashboard Section -->
+<div class="card-box" id="tableau-section">
+    <h2>How to see the National Parks:</h2>
+    <p>Below is an interactive Tableau viz that shows a roadtrip you can take to visit every National Park in the US:</p>
+
+    <div class='tableauPlaceholder' id='viz1796871035519' style='position: relative'><noscript><a href='#'><img alt='National Parks Road Trip ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ro&#47;RoadTrip_1&#47;NationalParksRoadTrip&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='RoadTrip_1&#47;NationalParksRoadTrip' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ro&#47;RoadTrip_1&#47;NationalParksRoadTrip&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1796871035519');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+    
+    </div>
+
+    <br>
+    <!-- On-Page Anchor Link -->
+    <a href="#top" class="anchor-btn">↑ Back to Top of Page</a>
+</div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Stephen C. Hawes | Web Development Final Project</p>
+    </footer>
+
+</body>
+</html>
